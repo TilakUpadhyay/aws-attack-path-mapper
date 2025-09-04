@@ -1,0 +1,9 @@
+{
+  "nodes": [
+    {"id": "user:alice", "type": "user"},
+    {"id": "role:Admin", "type": "role"}
+  ],
+  "edges": [
+    {"source": "user:alice", "target": "role:Admin", "type": "assume_role"}
+  ]
+}

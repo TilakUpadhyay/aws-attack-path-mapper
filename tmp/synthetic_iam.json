@@ -1,0 +1,23 @@
+{
+  "account_id": "111111111111",
+  "users": [
+    {"UserName": "alice", "Arn": "arn:aws:iam::111111111111:user/alice"}
+  ],
+  "roles": [
+    {
+      "RoleName": "Admin",
+      "Arn": "arn:aws:iam::111111111111:role/Admin",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {"Effect": "Allow", "Principal": {"AWS": ["arn:aws:iam::111111111111:user/alice"]}, "Action": "sts:AssumeRole"}
+        ]
+      },
+      "AttachedPolicies": [
+        {"PolicyName": "AdministratorAccess", "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"}
+      ],
+      "InlinePolicies": []
+    }
+  ],
+  "policies": []
+}

@@ -1,0 +1,31 @@
+{
+  "nodes": [
+    {
+      "id": "user:alice",
+      "type": "user",
+      "Arn": "arn:aws:iam::111111111111:user/alice"
+    },
+    {
+      "id": "role:Admin",
+      "type": "role",
+      "Arn": "arn:aws:iam::111111111111:role/Admin"
+    },
+    {
+      "id": "policy:arn:aws:iam::aws:policy/AdministratorAccess",
+      "type": "policy",
+      "PolicyName": "AdministratorAccess"
+    }
+  ],
+  "edges": [
+    {
+      "source": "user:alice",
+      "target": "role:Admin",
+      "type": "assume_role"
+    },
+    {
+      "source": "role:Admin",
+      "target": "policy:arn:aws:iam::aws:policy/AdministratorAccess",
+      "type": "attached"
+    }
+  ]
+}

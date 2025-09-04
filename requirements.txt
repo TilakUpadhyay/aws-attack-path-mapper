@@ -1,0 +1,6 @@
+boto3>=1.34.0
+networkx>=3.2.1
+neo4j>=5.19.0
+click>=8.1.7
+pyyaml>=6.0.2
+pytest>=8.2.0
